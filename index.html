@@ -121,52 +121,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 
 .demo-details{grid-column:1/-1;width:100%;margin:8px 0 2px;padding:12px 14px;border:1px solid #d7dfeb;border-radius:14px;background:#f8fafc}.demo-details summary{cursor:pointer;font-weight:800;color:#203b5a;list-style:none;font-size:15px}.demo-details summary::-webkit-details-marker{display:none}.demo-details summary:before{content:"▶";display:inline-grid;place-items:center;margin-right:10px;width:30px;height:30px;border-radius:50%;background:#f4c84a;color:#17283e;font-size:12px}.demo-details[open] summary:before{content:"▼"}.male-demo-stage{width:100%;max-width:820px;margin:12px auto 0}.male-demo-stage video{display:block;width:100%;height:auto;max-height:560px;aspect-ratio:16/9;object-fit:contain;border-radius:14px;background:#101820}.male-demo-loading{padding:24px;text-align:center;background:#eef2f7;border-radius:12px;color:#43536a;font-size:14px}.demo-caption{font-size:12px;color:#637083;margin:8px 0 0}
 
-/* Compact independent workout and weekly-task selectors */
-.navbox{display:grid;gap:8px;padding:9px 10px}
-.nav-caption{font-size:10px;font-weight:900;letter-spacing:.16em;color:#8b6a08;padding:0 2px 2px}
-.weekly-caption{margin-top:2px;padding-top:7px;border-top:1px solid #eee3c3}
-.navbox .daynav a{padding:5px 2px;border-radius:9px;border-width:1px;box-shadow:none}
-.navbox .daynav a span{font-size:12px;line-height:1.15}
-.navbox .daynav a small{font-size:9px}
-.navbox .nav-emoji{font-size:15px;margin-bottom:1px}
-.task-daynav a{background:#fff9e8}
-.task-hub,.task-week{background:#fff;border:1px solid #e8dfc7;border-radius:20px;padding:18px;margin:24px 0;box-shadow:0 8px 24px #26344a0c;scroll-margin-top:150px}
-.task-hub{border-top:4px solid #f2c84b}
-.task-week{border-top:4px solid #243b53}
-.task-hub-head,.task-week-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
-.task-hub h2,.task-week h2{margin:2px 0;color:#1d2c3d}
-.task-hub p,.task-week-title p{font-size:13px;color:#697586;margin:4px 0 0}
-.task-kicker{font-size:10px;letter-spacing:.15em;font-weight:900;color:#a17a08}
-.task-reset{border:1px solid #e6d69e;background:#fff7d9;color:#55420a;border-radius:9px;padding:7px 10px;font-size:11px;font-weight:800;white-space:nowrap}
-.task-list{display:grid;gap:0}
-.task-row{display:flex;align-items:center;gap:10px;padding:10px 8px;border-bottom:1px solid #edf0f3;min-width:0;cursor:pointer}
-.task-row:last-child{border-bottom:0}
-.task-row input{width:18px;height:18px;accent-color:#d5a900;flex:0 0 auto}
-.task-row span{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
-.task-row b{font-size:13px;color:#263548;font-weight:700}
-.task-row small{font-size:11px;color:#778293}
-.task-row em{font-size:10px;font-style:normal;font-weight:800;color:#765a08;background:#fff4cb;border-radius:99px;padding:5px 8px;white-space:nowrap}
-.task-row:has(input:checked) b,.task-row:has(input:checked) small{text-decoration:line-through;color:#8a929c}
-.task-day{background:#fffdf8;border:1px solid #eee5ce;border-radius:15px;padding:13px 15px;margin:13px 0;scroll-margin-top:155px}
-.task-day h3{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 4px;font-size:18px;color:#1d3048}
-.task-day h3 small{font-size:10px;font-weight:700;color:#9b7816;background:#fff2c5;padding:5px 8px;border-radius:99px}
-.task-day .task-row{padding:8px 5px}
-.task-day .task-row b{font-size:12px}
-@media(max-width:700px){
- .navbox{padding:7px 6px;gap:6px}
- .navbox .daynav{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
- .navbox .daynav a{padding:5px 1px}
- .navbox .daynav a span{font-size:11px}
- .navbox .daynav a small{font-size:8px}
- .navbox .nav-emoji{font-size:13px}
- .task-hub,.task-week{padding:13px;margin:17px 0}
- .task-hub-head,.task-week-title{align-items:flex-start}
- .task-reset{padding:6px 8px;font-size:10px}
- .task-day{padding:10px}
- .task-day h3{font-size:16px}
- .task-row{gap:8px;padding:9px 4px}
- .task-row b{font-size:12px}
-}
 
 </style>
 </head>
@@ -175,11 +129,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <header class="hero">
 <div class="kicker">Your personal home training guide</div>
 <h1>Build strength.<br/>Move every day.</h1>
-<p>A simple seven-day routine for a stronger chest, back, shoulders, arms and legs, a stronger core, better posture and a healthier waist.</p>
-<div class="pills"><span class="pill">7-day movement plan</span><span class="pill">4 strength days</span><span class="pill">GIF demonstrations included</span><span class="pill">Optional food ideas</span></div>
-</header><div class="navbox"><div class="nav-caption">WORKOUT</div><nav aria-label="Jump to workout day" class="daynav"><a aria-label="💪 Sunday — Push-up day" href="#sunday"><span aria-hidden="true" class="nav-emoji">💪</span> <span>Sun</span><small>Sunday</small></a><a aria-label="🧗 Monday — Pull-up day" href="#monday"><span aria-hidden="true" class="nav-emoji">🧗</span> <span>Mon</span><small>Monday</small></a><a aria-label="🚶 Tuesday — Walk &amp; core day" href="#tuesday"><span aria-hidden="true" class="nav-emoji">🚶</span> <span>Tue</span><small>Tuesday</small></a><a aria-label="🦵 Wednesday — Leg day" href="#wednesday"><span aria-hidden="true" class="nav-emoji">🦵</span> <span>Wed</span><small>Wednesday</small></a><a aria-label="🏋️ Thursday — Upper-body day" href="#thursday"><span aria-hidden="true" class="nav-emoji">🏋️</span> <span>Thu</span><small>Thursday</small></a><a aria-label="❤️ Friday — Cardio &amp; mobility" href="#friday"><span aria-hidden="true" class="nav-emoji">❤️</span> <span>Fri</span><small>Friday</small></a><a aria-label="🧘 Saturday — Recovery day" href="#saturday"><span aria-hidden="true" class="nav-emoji">🧘</span> <span>Sat</span><small>Saturday</small></a></nav><div class="nav-caption weekly-caption">WEEKLY TASKS</div><nav aria-label="Jump to weekly tasks" class="daynav task-daynav">
-<a href="#tasks-sunday"><span>Sun</span><small>Sunday</small></a><a href="#tasks-monday"><span>Mon</span><small>Monday</small></a><a href="#tasks-tuesday"><span>Tue</span><small>Tuesday</small></a><a href="#tasks-wednesday"><span>Wed</span><small>Wednesday</small></a><a href="#tasks-thursday"><span>Thu</span><small>Thursday</small></a><a href="#tasks-friday"><span>Fri</span><small>Friday</small></a><a href="#tasks-saturday"><span>Sat</span><small>Saturday</small></a>
-</nav></div><div aria-label="Workout day icons" class="day-icon-legend">
+<p>A simple seven-day exercise plan for strength, a stronger core, better posture and overall fitness.</p>
+<div class="pills"><span class="pill">7-day movement plan</span><span class="pill">4 strength days</span><span class="pill">Exercise video demonstrations</span></div>
+</header><div class="navbox"><div class="nav-caption">WORKOUT</div><nav aria-label="Jump to workout day" class="daynav"><a aria-label="💪 Sunday — Push-up day" href="#sunday"><span aria-hidden="true" class="nav-emoji">💪</span> <span>Sun</span><small>Sunday</small></a><a aria-label="🧗 Monday — Pull-up day" href="#monday"><span aria-hidden="true" class="nav-emoji">🧗</span> <span>Mon</span><small>Monday</small></a><a aria-label="🚶 Tuesday — Walk &amp; core day" href="#tuesday"><span aria-hidden="true" class="nav-emoji">🚶</span> <span>Tue</span><small>Tuesday</small></a><a aria-label="🦵 Wednesday — Leg day" href="#wednesday"><span aria-hidden="true" class="nav-emoji">🦵</span> <span>Wed</span><small>Wednesday</small></a><a aria-label="🏋️ Thursday — Upper-body day" href="#thursday"><span aria-hidden="true" class="nav-emoji">🏋️</span> <span>Thu</span><small>Thursday</small></a><a aria-label="❤️ Friday — Cardio &amp; mobility" href="#friday"><span aria-hidden="true" class="nav-emoji">❤️</span> <span>Fri</span><small>Friday</small></a><a aria-label="🧘 Saturday — Recovery day" href="#saturday"><span aria-hidden="true" class="nav-emoji">🧘</span> <span>Sat</span><small>Saturday</small></a></nav></div><div aria-label="Workout day icons" class="day-icon-legend">
 <span>💪 Push</span><span>🧗 Pull</span><span>🚶 Light cardio</span><span>🦵 Legs</span>
 <span>🏋️ Upper body</span><span>❤️ Mobility</span><span>🧘 Recovery</span>
 </div>
@@ -232,7 +184,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A compound pushing exercise that builds upper-body strength with no extra equipment.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Strengthens chest muscles.</li><li>Works triceps.</li><li>Trains the front shoulders.</li><li>Challenges core bracing.</li><li>Scales easily from wall to full push-ups.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="push up"><summary>▶ Watch Push-ups · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="push up"><summary>▶ Watch Push-ups · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -243,7 +195,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A useful overhead press for shoulder and arm development.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Trains the deltoids.</li><li>Works triceps.</li><li>Builds overhead strength.</li><li>Challenges standing core stability.</li><li>Progresses with reps or heavier weights.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="shoulder press"><summary>▶ Watch Dumbbell shoulder press · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="shoulder press"><summary>▶ Watch Dumbbell shoulder press · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -254,7 +206,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A focused side-shoulder exercise to complement pressing.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Targets side deltoids.</li><li>Can contribute to broader-looking shoulders.</li><li>Builds shoulder endurance.</li><li>Adds work not fully covered by push-ups.</li><li>Works well with light dumbbells and control.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="dumbbell lateral raise"><summary>▶ Watch Lateral raises · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="dumbbell lateral raise"><summary>▶ Watch Lateral raises · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -265,7 +217,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A compound pushing exercise that builds upper-body strength with no extra equipment.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Strengthens chest muscles.</li><li>Works triceps.</li><li>Trains the front shoulders.</li><li>Challenges core bracing.</li><li>Scales easily from wall to full push-ups.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="push up"><summary>▶ Watch Push-ups · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="push up"><summary>▶ Watch Push-ups · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -276,7 +228,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A core stability exercise that trains bracing rather than repeated bending.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Trains abdominal bracing.</li><li>Works obliques and trunk stabilisers.</li><li>Challenges shoulder support.</li><li>Practises body alignment.</li><li>Requires no equipment.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="plank"><summary>▶ Watch Plank · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article></div>
+<details class="demo-details" data-exercise="plank"><summary>▶ Watch Plank · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article></div>
 <div class="food"><strong>Optional food idea</strong><p>Optional meal idea: eggs or paneer + roti/oats + vegetables. Add milk or a protein shake if you need help reaching your daily protein target.</p></div>
 <div class="meal-rhythm">
 <h4>Daily food reminders — keep these in mind</h4>
@@ -307,7 +259,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A high-value vertical pull for back and arm strength; use assistance as needed.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Trains lats for back width.</li><li>Works biceps and upper back.</li><li>Builds grip strength.</li><li>Challenges trunk control.</li><li>Develops vertical pulling strength.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="pull up"><summary>▶ Watch Pull-ups / assisted pull-ups · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="pull up"><summary>▶ Watch Pull-ups / assisted pull-ups · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 <div class="no-gif">Demonstration unavailable</div>
 <div class="exercise-copy">
@@ -318,7 +270,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A horizontal pull that trains the back even before full pull-ups are possible.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Works lats and mid-back.</li><li>Trains rear shoulders.</li><li>Works biceps as helpers.</li><li>Builds one-arm coordination.</li><li>Supports strength for pulling tasks.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="dumbbell row"><summary>▶ Watch Dumbbell rows · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="dumbbell row"><summary>▶ Watch Dumbbell rows · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -329,7 +281,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> Direct biceps work to complement pull-ups and rows.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Targets biceps.</li><li>Trains elbow-flexion strength.</li><li>Adds direct arm volume.</li><li>Easy to track and progress.</li><li>Works with your home dumbbells.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="dumbbell biceps curl"><summary>▶ Watch Biceps curls · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="dumbbell biceps curl"><summary>▶ Watch Biceps curls · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -340,7 +292,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A neutral-grip curl that also trains muscles of the forearm and upper arm.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Works brachialis.</li><li>Works brachioradialis in the forearm.</li><li>Builds elbow-flexion strength.</li><li>Complements regular curls.</li><li>Can support carrying and lifting tasks.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="hammer curl"><summary>▶ Watch Hammer curls · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="hammer curl"><summary>▶ Watch Hammer curls · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -351,7 +303,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> An optional grip and hanging drill, not a full back workout.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Builds grip endurance.</li><li>Practises the pull-up starting position.</li><li>Trains forearms isometrically.</li><li>Builds tolerance for overhead hanging.</li><li>Offers a simple progress measure.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="dead hang"><summary>▶ Watch Dead hangs · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article></div>
+<details class="demo-details" data-exercise="dead hang"><summary>▶ Watch Dead hangs · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article></div>
 <div class="food"><strong>Optional food idea</strong><p>Optional meal idea: chicken or fish + rice/roti + vegetables. Dal or roasted chana can add protein and fibre.</p></div>
 <div class="meal-rhythm">
 <h4>Daily food reminders — keep these in mind</h4>
@@ -393,7 +345,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A core stability exercise that trains bracing rather than repeated bending.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Trains abdominal bracing.</li><li>Works obliques and trunk stabilisers.</li><li>Challenges shoulder support.</li><li>Practises body alignment.</li><li>Requires no equipment.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="plank"><summary>▶ Watch Plank · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="plank"><summary>▶ Watch Plank · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -404,7 +356,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A beginner-friendly hip-extension exercise for glute strength.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Strengthens glute muscles.</li><li>Trains hip extension.</li><li>Adds posterior-chain work.</li><li>Improves awareness of glute engagement.</li><li>Can progress with pauses or added load.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="glute bridge"><summary>▶ Watch Glute bridges · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="glute bridge"><summary>▶ Watch Glute bridges · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 <div class="no-gif">Demonstration unavailable</div>
 <div class="exercise-copy">
@@ -415,7 +367,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A gentle neck-posture drill, not a neck-fat reduction exercise.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Practises neutral head position.</li><li>Gently activates deep neck flexors.</li><li>Builds awareness of forward-head posture.</li><li>Needs no equipment.</li><li>Fits into short desk breaks.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="chin tuck"><summary>▶ Watch Chin tucks · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="chin tuck"><summary>▶ Watch Chin tucks · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 <div class="no-gif">Demonstration unavailable</div>
 <div class="exercise-copy">
@@ -430,11 +382,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <article class="exercise">
 <div aria-hidden="true" class="exercise-placeholder" style="height:105px;border-radius:10px;background:#f6f7f8;display:grid;place-items:center;color:#637083;font-size:12px;text-align:center;padding:8px">Core control<br/>slow reps</div>
 <div><h4>Dead bugs</h4><div class="dose">2 sets × 8 each side</div><div class="exercise-time">⏱ Estimated time: 3–4 min</div><p>Keep your lower back gently supported; move opposite arm and leg slowly. Stop if your back arches or you feel pain.</p><div class="rating">★★★★☆ <small>4/5 · Core control</small></div><p class="why">Selected to train deep abdominal control without adding much fatigue.</p></div>
-<details class="demo-details" data-exercise="dead bug"><summary>▶ Watch Dead bugs · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="dead bug"><summary>▶ Watch Dead bugs · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 <div aria-hidden="true" class="exercise-placeholder" style="height:105px;border-radius:10px;background:#f6f7f8;display:grid;place-items:center;color:#637083;font-size:12px;text-align:center;padding:8px">Side core<br/>hold steady</div>
 <div><h4>Side plank (knees bent if needed)</h4><div class="dose">2 sets × 15–25 seconds each side</div><div class="exercise-time">⏱ Estimated time: 2–3 min</div><p>Keep your body in a straight line and breathe normally. Use the bent-knee version if the full version is too difficult.</p><div class="rating">★★★★☆ <small>4/5 · Side core</small></div><p class="why">Builds side-core strength and trunk stability; it does not directly burn love-handle fat.</p></div>
-<details class="demo-details" data-exercise="side plank"><summary>▶ Watch Side plank (knees bent if needed) · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="side plank"><summary>▶ Watch Side plank (knees bent if needed) · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 </div><div class="face-neck-mini" style="margin-top:14px;padding:13px 15px;border-radius:14px;background:#f5f3ff;border:1px solid #e4defa">
 <p class="exercise-time">⏱ Estimated time: 3–4 minutes total.</p><h4 style="margin:0 0 7px">Face &amp; neck posture — 3 to 4 minutes</h4>
 <ul style="margin:6px 0 0;padding-left:18px">
@@ -474,7 +426,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A foundational multi-joint leg exercise.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Works quadriceps.</li><li>Trains glutes and adductors.</li><li>Challenges core stability.</li><li>Builds sit-to-stand strength.</li><li>Can progress with dumbbells or harder variations.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="bodyweight squat"><summary>▶ Watch Squats · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="bodyweight squat"><summary>▶ Watch Squats · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -485,7 +437,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A single-leg exercise that develops leg strength and coordination.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Works quadriceps.</li><li>Strengthens glutes.</li><li>Trains balance and coordination.</li><li>Helps reveal side-to-side differences.</li><li>Builds strength for stepping and stairs.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="reverse lunge"><summary>▶ Watch Reverse lunges · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="reverse lunge"><summary>▶ Watch Reverse lunges · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -496,7 +448,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A beginner-friendly hip-extension exercise for glute strength.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Strengthens glute muscles.</li><li>Trains hip extension.</li><li>Adds posterior-chain work.</li><li>Improves awareness of glute engagement.</li><li>Can progress with pauses or added load.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="glute bridge"><summary>▶ Watch Glute bridges · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="glute bridge"><summary>▶ Watch Glute bridges · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -507,7 +459,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A core exercise; straps may reduce grip limitation but must be securely attached.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Trains abdominal muscles.</li><li>Challenges pelvic control.</li><li>Works hip flexors.</li><li>Builds hanging-position control.</li><li>Can progress toward straighter-leg raises.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="hanging knee raise"><summary>▶ Watch Hanging knee raises · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="hanging knee raise"><summary>▶ Watch Hanging knee raises · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 <div class="no-gif">Demonstration unavailable</div>
 <div class="exercise-copy">
@@ -518,7 +470,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> Direct calf training to complement squats and lunges.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Works gastrocnemius.</li><li>Works soleus, especially with bent knees.</li><li>Builds ankle push-off strength.</li><li>Supports walking and stair climbing.</li><li>Easy to progress with pauses or load.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="calf raise"><summary>▶ Watch Calf raises · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article></div>
+<details class="demo-details" data-exercise="calf raise"><summary>▶ Watch Calf raises · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article></div>
 <div class="food"><strong>Optional food idea</strong><p>Optional meal idea: paneer or chicken + roti/rice + vegetables. Include dal if the meal is short on protein.</p></div>
 <div class="meal-rhythm">
 <h4>Daily food reminders — keep these in mind</h4>
@@ -549,7 +501,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A compound pushing exercise that builds upper-body strength with no extra equipment.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Strengthens chest muscles.</li><li>Works triceps.</li><li>Trains the front shoulders.</li><li>Challenges core bracing.</li><li>Scales easily from wall to full push-ups.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="push up"><summary>▶ Watch Push-ups · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="push up"><summary>▶ Watch Push-ups · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 <div class="no-gif">Demonstration unavailable</div>
 <div class="exercise-copy">
@@ -560,7 +512,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A horizontal pull that trains the back even before full pull-ups are possible.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Works lats and mid-back.</li><li>Trains rear shoulders.</li><li>Works biceps as helpers.</li><li>Builds one-arm coordination.</li><li>Supports strength for pulling tasks.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="dumbbell row"><summary>▶ Watch Dumbbell rows · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="dumbbell row"><summary>▶ Watch Dumbbell rows · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -571,7 +523,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A useful overhead press for shoulder and arm development.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Trains the deltoids.</li><li>Works triceps.</li><li>Builds overhead strength.</li><li>Challenges standing core stability.</li><li>Progresses with reps or heavier weights.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="shoulder press"><summary>▶ Watch Dumbbell shoulder press · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="shoulder press"><summary>▶ Watch Dumbbell shoulder press · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 
 <div class="exercise-copy">
@@ -582,7 +534,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> Direct biceps work to complement pull-ups and rows.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Targets biceps.</li><li>Trains elbow-flexion strength.</li><li>Adds direct arm volume.</li><li>Easy to track and progress.</li><li>Works with your home dumbbells.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="dumbbell biceps curl"><summary>▶ Watch Biceps curls · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="dumbbell biceps curl"><summary>▶ Watch Biceps curls · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 <div class="no-gif">Demonstration unavailable</div>
 <div class="exercise-copy">
@@ -635,7 +587,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p class="why"><b>Why selected:</b> A simple upper-back activation drill for desk breaks.</p>
 <details class="benefits"><summary>5 benefits</summary><ul><li>Activates muscles between shoulder blades.</li><li>Builds shoulder-position awareness.</li><li>Encourages gentle upper-back movement.</li><li>Requires no equipment.</li><li>Easy to repeat during work breaks.</li></ul></details>
 </div>
-<details class="demo-details" data-exercise="shoulder blade squeeze"><summary>▶ Watch Shoulder blade squeezes · Male demo (20 sec)</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration only · playback limited to 20 seconds</p></details></article>
+<details class="demo-details" data-exercise="shoulder blade squeeze"><summary>▶ Watch Shoulder blade squeezes · Male video</summary><div class="male-demo-stage"><div class="male-demo-loading">Tap to load male exercise demonstration.</div><video controls playsinline preload="none" hidden></video></div><p class="demo-caption">Male exercise demonstration · use the controls to play the full clip</p></details></article>
 <article class="exercise">
 <div class="no-gif">Demonstration unavailable</div>
 <div class="exercise-copy">
@@ -779,6 +731,17 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <li><b>Hydration:</b> drink to thirst and increase sensibly with heat and sweating; don't force excessive water.</li>
 <li><b>Health checks:</b> keep routine checks with a clinician, including blood pressure and appropriate screening. Exercise does not replace medical care.</li>
 </ul>
+<h3 style="margin-top:14px">Daily face &amp; neck exercise — 5 minutes</h3>
+<p>These gentle movements are for posture, mobility and muscle awareness. They do not burn cheek, chin or neck fat directly. Move slowly, breathe normally and never force your neck.</p>
+<div class="coverage-grid face-neck-mini">
+<div><b>1. Chin tucks</b><span>2 sets × 8 reps. Sit tall, look straight ahead, glide your head straight back (make a gentle double chin), hold 3 seconds, then relax. Do not tip your head down.</span></div>
+<div><b>2. Gentle side-neck stretch</b><span>Hold 15–20 seconds per side. Keep one shoulder relaxed and tilt your ear gently toward the opposite shoulder. Do not pull your head with your hand.</span></div>
+<div><b>3. Neck rotation</b><span>5 slow reps each side. Turn your head only through a comfortable range; keep shoulders still. No circles or fast movements.</span></div>
+<div><b>4. Shoulder-blade squeezes</b><span>2 sets × 10 reps. Draw shoulder blades gently back and down, hold 2 seconds, then release.</span></div>
+<div><b>5. Cheek-lift practice</b><span>8–10 gentle reps. Smile softly with lips together, lift your cheeks without clenching your jaw, hold 3 seconds and relax.</span></div>
+<div><b>6. Jaw relaxation</b><span>5 slow breaths. Let your teeth stay slightly apart, tongue rest comfortably, and massage the jaw muscles lightly. Do not clench or force jaw movements.</span></div>
+</div>
+<p><b>Safety:</b> Stop if you feel pain, dizziness, tingling, headache or jaw clicking/pain. Avoid neck bridges, weighted neck exercises, forceful stretching and aggressive jaw trainers.</p>
 <h3 style="margin-top:14px">For a leaner-looking face and neck</h3>
 <p>There is no reliable face-fat or neck-fat spot-reduction exercise. If you have excess overall body fat, gradual overall fat loss may also reduce facial and neck fullness. Facial shape is also influenced by genetics, bone structure and normal fluid shifts. Avoid crash diets, dehydration, slimming products and aggressive jaw/neck routines.</p>
 <p style="font-size:11px;color:#596779;margin:8px 0 0">If facial or neck swelling is sudden, persistent, painful, one-sided, or comes with trouble breathing or swallowing, seek medical advice promptly.</p>
@@ -805,24 +768,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 <p>During your shift, stand and move for 2–3 minutes every 30–60 minutes where practical. These short breaks help reduce long uninterrupted sitting, but still aim to build towards 150 minutes of moderate cardio each week. Keep your 7–8 hours of sleep after night shift.</p>
 </div>
 
-<section class="task-hub" id="daily-tasks">
-  <div class="task-hub-head"><div><span class="task-kicker">EVERY DAY</span><h2>Daily Tasks</h2><p>Small routines to keep your day on track.</p></div><button class="task-reset" type="button" data-reset-scope="daily">Reset today</button></div>
-  <div class="task-list daily-list" data-task-scope="daily">
-    <label class="task-row"><input type="checkbox" data-task-id="kg-enquiries"><span><b>KG — Enquiries & customer care</b><small>WhatsApp replies, customer DMs, follow-ups and orders</small></span></label>
-    <label class="task-row"><input type="checkbox" data-task-id="li-birthdays"><span><b>LI — Birthday wishes & important messages</b></span><em>10 min</em></label>
-    <label class="task-row"><input type="checkbox" data-task-id="prayers"><span><b>Prayers</b></span><em>5 times</em></label>
-    <label class="task-row"><input type="checkbox" data-task-id="exercise"><span><b>Exercise</b></span><em>20 min</em></label>
-  </div>
-</section>
-<section class="task-week" id="weekly-tasks">
-  <div class="task-week-title"><div><span class="task-kicker">PLAN • ENGAGE • GROW</span><h2>Weekly Tasks</h2><p>Select a day above to jump straight to its checklist.</p></div><button class="task-reset" type="button" data-reset-scope="weekly">Reset this week</button></div>
-  <section class="task-day" id="tasks-sunday"><h3>Sunday <small>Plan & ideate</small></h3><div class="task-list" data-task-scope="weekly">
-    <label class="task-row"><input type="checkbox" data-task-id="sun-kg-image"><span><b>KG — Book image post (1)</b></span></label>
-    <label class="task-row"><input type="checkbox" data-task-id="sun-ig-comments"><span><b>IG — Book comments</b></span><em>20 min</em></label>
-    <label class="task-row"><input type="checkbox" data-task-id="sun-reading"><span><b>Reading</b></span><em>15–20 min</em></label>
-    <label class="task-row"><input type="checkbox" data-task-id="sun-fb-fr"><span><b>FB Personal — Friend requests (10)</b></span></label>
-    <label class="task-row"><input type="checkbox" data-task-id="sun-kg-ideas"><span><b>KG — New book/content ideas</b></span><em>20 min</em></label>
-  </div></section>
+
   <section class="task-day" id="tasks-monday"><h3>Monday <small>Create & connect</small></h3><div class="task-list" data-task-scope="weekly">
     <label class="task-row"><input type="checkbox" data-task-id="mon-reel"><span><b>KG — Reel creation + cross-post</b></span></label>
     <label class="task-row"><input type="checkbox" data-task-id="mon-ig-follow"><span><b>IG — Follow potential readers (10)</b></span></label>
@@ -879,31 +825,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d6a9
 
 
 <script>
-(function(){const videos={"push up":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/push-ups.mp4","shoulder press":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-alternate-shoulder-press.mp4","dumbbell lateral raise":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-lateral-raise.mp4","pull up":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-assisted-pull-up.mp4","dumbbell row":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-bent-over-row.mp4","dumbbell biceps curl":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-biceps-curl.mp4","hammer curl":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-cross-body-hammer-curl.mp4","glute bridge":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-bridge-pose-setu-bandhasana.mp4","bodyweight squat":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/squat.mp4","reverse lunge":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-lunge.mp4","hanging knee raise":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/hanging-leg-hip-raise.mp4","calf raise":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-standing-calf-raise.mp4","side plank":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/side-bridge-side-plank.mp4","chin tuck":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-chin-to-chest-stretch.mp4","shoulder blade squeeze":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-band-warm-up-shoulder-stretch.mp4"};document.querySelectorAll('.demo-details[data-exercise]').forEach(panel=>{const video=panel.querySelector('video');const message=panel.querySelector('.male-demo-loading');panel.addEventListener('toggle',()=>{if(!panel.open){video.pause();return;}if(video.dataset.ready==='1')return;const url=videos[panel.dataset.exercise];if(!url){message.textContent='A verified male video is not available for this movement yet. Follow the written demonstration above.';return;}video.src=url;video.hidden=false;video.preload='metadata';video.dataset.ready='1';message.remove();video.addEventListener('timeupdate',()=>{if(video.currentTime>=20){video.pause();video.currentTime=20;}});video.addEventListener('error',()=>{const note=document.createElement('p');note.className='male-demo-loading';note.textContent='This video host could not deliver the clip. Please try again later.';video.replaceWith(note);},{once:true});});});})();
+(function(){const videos={"push up":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/push-ups.mp4","shoulder press":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-alternate-shoulder-press.mp4","dumbbell lateral raise":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-lateral-raise.mp4","pull up":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-assisted-pull-up.mp4","dumbbell row":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-bent-over-row.mp4","dumbbell biceps curl":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-biceps-curl.mp4","hammer curl":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-cross-body-hammer-curl.mp4","glute bridge":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-bridge-pose-setu-bandhasana.mp4","bodyweight squat":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/squat.mp4","reverse lunge":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-lunge.mp4","hanging knee raise":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/hanging-leg-hip-raise.mp4","calf raise":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-standing-calf-raise.mp4","side plank":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/side-bridge-side-plank.mp4","chin tuck":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-chin-to-chest-stretch.mp4","shoulder blade squeeze":"https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-band-warm-up-shoulder-stretch.mp4"};document.querySelectorAll('.demo-details[data-exercise]').forEach(panel=>{const video=panel.querySelector('video');const message=panel.querySelector('.male-demo-loading');panel.addEventListener('toggle',()=>{if(!panel.open){video.pause();return;}if(video.dataset.ready==='1')return;const url=videos[panel.dataset.exercise];if(!url){message.textContent='A verified male video is not available for this movement yet. Follow the written demonstration above.';return;}video.src=url;video.hidden=false;video.preload='metadata';video.dataset.ready='1';message.remove();video.addEventListener('error',()=>{const note=document.createElement('p');note.className='male-demo-loading';note.textContent='This clip could not be loaded from the video host. Use this exercise-specific video search instead: ';const fallback=document.createElement('a');fallback.href='https://www.youtube.com/results?search_query='+encodeURIComponent(panel.dataset.exercise+' exercise demonstration');fallback.target='_blank';fallback.rel='noopener noreferrer';fallback.textContent='Find a demonstration on YouTube';note.appendChild(fallback);video.replaceWith(note);},{once:true});});});})();
 </script>
 
-
-<script>
-(function(){
-  const pad=n=>String(n).padStart(2,'0');
-  const now=new Date();
-  const today=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
-  const monday=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const day=(monday.getDay()+6)%7;
-  monday.setDate(monday.getDate()-day);
-  const week=monday.getFullYear()+"-"+pad(monday.getMonth()+1)+"-"+pad(monday.getDate());
-  function keyFor(box){const scope=box.closest('[data-task-scope]')?.dataset.taskScope||'weekly';return 'azam-daily-'+scope+'-'+(scope==='daily'?today:week)+'-'+box.dataset.taskId;}
-  document.querySelectorAll('.task-list input[type="checkbox"][data-task-id]').forEach(box=>{
-    const key=keyFor(box);try{box.checked=localStorage.getItem(key)==='1';}catch(e){}
-    box.addEventListener('change',()=>{try{localStorage.setItem(key,box.checked?'1':'0');}catch(e){}});
-  });
-  document.querySelectorAll('[data-reset-scope]').forEach(button=>button.addEventListener('click',()=>{
-    const scope=button.dataset.resetScope;
-    document.querySelectorAll('.task-list[data-task-scope="'+scope+'"] input[type="checkbox"]').forEach(box=>{
-      box.checked=false;try{localStorage.removeItem(keyFor(box));}catch(e){}
-    });
-  }));
-})();
-</script>
 
 </body></html>
