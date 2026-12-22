@@ -831,20 +831,25 @@ document.querySelectorAll('.demo-details[data-exercise]').forEach(panel=>{
   }
   if(!video) return;
   let timer=null;
-  const showFallback=()=>{
+  const clearLoadTimer=()=>{
     if(timer){clearTimeout(timer);timer=null;}
+  };
+  const showFallback=()=>{
+    clearLoadTimer();
+    video.pause();
+    video.hidden=true;
     if(message) message.textContent='The hosted clip did not load. Use the exercise-specific demonstration link below.';
     fallback.style.fontWeight='700';
   };
   video.addEventListener('error',showFallback);
-  video.addEventListener('stalled',showFallback);
-  video.addEventListener('loadedmetadata',()=>{if(timer){clearTimeout(timer);timer=null;}});
+  video.addEventListener('abort',showFallback);
+  video.addEventListener('canplay',clearLoadTimer);
   panel.addEventListener('toggle',()=>{
     if(!panel.open){video.pause();return;}
     if(video.dataset.ready==='1') return;
     video.src=url; video.hidden=false; video.preload='metadata'; video.dataset.ready='1';
     if(message) message.remove();
-    timer=setTimeout(()=>{if(video.readyState===0) showFallback();},12000);
+    timer=setTimeout(()=>{if(video.readyState<2) showFallback();},12000);
     video.load();
   });
 });
