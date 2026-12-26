@@ -11,24 +11,23 @@
 html{scroll-behavior:smooth;scroll-padding-top:100px}
 body{margin:0;background:#f5f6f8;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
 a{color:#765900}
-.wrap{max-width:980px;margin:0 auto;padding:18px 16px 52px}
+.wrap{max-width:1000px;margin:0 auto;padding:18px 16px 54px}
 .hero{background:linear-gradient(125deg,#171717,#383326 65%,#6c581b);border:1px solid #e4c54c;border-radius:22px;color:#fff;padding:30px 26px;box-shadow:0 12px 30px #1a1b1d18}
 .kicker{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:9px 0}
-.hero p{max-width:650px;color:#ece8dc;margin:10px 0}
+.hero p{max-width:700px;color:#ece8dc;margin:10px 0}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .pill{border:1px solid #ffffff50;border-radius:999px;padding:6px 10px;font-size:12px}
 .navbox{position:sticky;top:0;z-index:20;margin:12px 0;padding:9px;background:#fffdf7ef;border:1px solid #eadfb8;border-radius:15px;backdrop-filter:blur(10px);box-shadow:0 5px 18px #1823340c}
 .daynav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-.daynav a{text-decoration:none;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 3px;color:#293849;font-size:12px;font-weight:800}
+.daynav a{text-decoration:none;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 3px;color:#293849;font-size:12px;font-weight:800}
 .daynav a:hover,.daynav a:focus{background:#fff0b7;border-color:#d4a800;outline:2px solid #d4a800;outline-offset:1px}
-.intro-card,.tip,.coverage,.day-section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin:15px 0;box-shadow:0 5px 18px #1a263408}
-.intro-card h2,.coverage h2{margin:0 0 7px;color:var(--navy);font-size:21px}
-.intro-card p,.coverage p,.tip p{margin:6px 0;color:#4f5c6b;font-size:14px}
-.callout{background:#fff8df;border:1px solid #efdfac;border-radius:13px;padding:12px 14px;margin:12px 0}
+.panel,.coverage,.day-section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin:15px 0;box-shadow:0 5px 18px #1a263408}
+.panel h2,.coverage h2{margin:0 0 7px;color:var(--navy);font-size:21px}
+.panel p,.coverage p{margin:6px 0;color:#4f5c6b;font-size:14px}
+.callout{background:#fff8df;border:1px solid #efdfac;border-radius:13px;padding:12px 14px;margin:12px 0;color:#4f4b3f;font-size:13px}
 .callout strong{color:#5b4600}
 .day-section{scroll-margin-top:100px;padding:20px}
-.day-section:nth-of-type(even){border-top:4px solid var(--gold)}
 .day-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
 .day-tag{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#99740b;font-weight:800}
 h2.day-title{font-size:23px;color:var(--navy);line-height:1.2;margin:4px 0}
@@ -36,30 +35,36 @@ h2.day-title{font-size:23px;color:var(--navy);line-height:1.2;margin:4px 0}
 .toplink{font-size:12px;font-weight:800;white-space:nowrap;text-decoration:none}
 .session-note{background:#f1f6fc;border:1px solid #dbe6f2;border-radius:12px;padding:10px 12px;color:#40566e;font-size:12px;margin:10px 0 14px}
 .exercise-list{display:flex;flex-direction:column;gap:12px}
-.exercise{display:grid;grid-template-columns:minmax(180px,270px) minmax(0,1fr);gap:16px;align-items:center;padding:13px;border:1px solid #e5e9ef;border-radius:15px;background:linear-gradient(145deg,#fff,#fbfcff)}
+.exercise{display:grid;grid-template-columns:minmax(190px,285px) minmax(0,1fr);gap:16px;align-items:center;padding:13px;border:1px solid #e5e9ef;border-radius:15px;background:linear-gradient(145deg,#fff,#fbfcff)}
 .demo{min-width:0;background:#f5f7f9;border-radius:12px;padding:7px;text-align:center}
-.exercise-gif{display:block;width:100%;height:auto;max-height:245px;aspect-ratio:4/3;object-fit:contain;border-radius:8px;background:#f5f7f9}
+.exercise-gif{display:block;width:100%;height:auto;max-height:250px;aspect-ratio:4/3;object-fit:contain;border-radius:8px;background:#f5f7f9}
 .load-status{font-size:11px;color:#647184;margin:5px 0 0;min-height:1.2em}
 .load-status.loaded{color:var(--green);font-weight:700}
 .load-status.failed{color:var(--red);font-weight:700}
 .exercise h3{font-size:16px;color:#213b5a;margin:0 0 5px}
+.muscle{font-size:11px!important;color:#7b5d0a!important;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin:4px 0!important}
 .dose{display:inline-block;padding:5px 8px;background:#fff2c5;border:1px solid #f0dfaa;border-radius:8px;color:#5b4600;font-size:12px;font-weight:800;margin:0 0 7px}
 .exercise p{font-size:13px;color:#5a6675;margin:5px 0}
-.muscle{font-size:11px!important;color:#7b5d0a!important;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
 .guide-link{font-size:11px;font-weight:700;display:inline-block;margin-top:5px}
-.no-demo{padding:10px 12px;background:#fff3f2;border:1px solid #f0cfcb;border-radius:10px;color:#873d38;font-size:12px}
-.small-list{padding-left:19px;margin:7px 0}
-.small-list li{font-size:13px;color:#4f5c6b;margin:5px 0}
+.no-demo{padding:11px;background:#fff3f2;border:1px solid #f0cfcb;border-radius:10px;color:#873d38;font-size:12px}
+.tool-panel{border:1px solid #e8e1ce;background:#fffdf6;border-radius:16px;padding:15px;margin:14px 0}
+.tool-panel h3{margin:0 0 5px;color:#213b5a;font-size:16px}
+.tool-panel p{font-size:13px;color:#4f5c6b;margin:5px 0}
+.tool-dose{display:inline-block;background:#fff0bd;border:1px solid #ecd891;border-radius:8px;padding:5px 8px;font-size:12px;font-weight:800;color:#5b4600;margin:5px 0}
+.tool-steps{padding-left:19px;margin:7px 0}
+.tool-steps li{font-size:13px;color:#4f5c6b;margin:5px 0}
 .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .mini{background:#f7f8fb;border:1px solid #e8ebf1;border-radius:13px;padding:13px}
 .mini h3{margin:0 0 5px;color:#213b5a;font-size:15px}
 .mini p{font-size:13px;margin:4px 0;color:#566273}
+.week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.week-grid .mini b{font-size:12px;color:#795b0c}
 .footer{text-align:center;color:#778293;font-size:11px;margin:24px 0}
-@media(max-width:680px){
+@media(max-width:700px){
  .wrap{padding:10px 9px 38px}.hero{padding:23px 18px}.navbox{padding:7px}.daynav{grid-template-columns:repeat(4,minmax(0,1fr))}
  .daynav a{padding:8px 2px}.day-section{padding:14px}.day-head{align-items:center}
- .exercise{grid-template-columns:1fr;gap:10px;padding:10px}.exercise-gif{max-height:265px}
- .two-col{grid-template-columns:1fr}h2.day-title{font-size:21px}
+ .exercise{grid-template-columns:1fr;gap:10px;padding:10px}.exercise-gif{max-height:270px}
+ .two-col,.week-grid{grid-template-columns:1fr}h2.day-title{font-size:21px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -68,138 +73,165 @@ h2.day-title{font-size:23px;color:var(--navy);line-height:1.2;margin:4px 0}
 <div class="wrap" id="top">
 <header class="hero">
 <div class="kicker">Your home training plan</div>
-<h1>Build strength.<br>Stay lean. Move well.</h1>
-<p>A varied seven-day routine built around your dumbbells, pull-up bar, hand gripper and stretching equipment. No treadmill, stepmill or gym machine is required.</p>
-<div class="pills"><span class="pill">4 strength days</span><span class="pill">Core &amp; no-machine cardio</span><span class="pill">Neck &amp; posture work</span><span class="pill">GIFs load as you scroll</span></div>
+<h1>Build strength.<br>Improve your physique.</h1>
+<p>A seven-day routine using only your dumbbells, pull-up bar, hand gripper, spring-style tummy trimmer and foot-stretching device. Every exercise is standing, floor-based or uses the equipment you own. No bench or cardio machine is required.</p>
+<div class="pills"><span class="pill">4 strength sessions</span><span class="pill">Core &amp; conditioning</span><span class="pill">Grip, wrist &amp; neck work</span><span class="pill">GIFs load as you scroll</span></div>
 </header>
 
 <nav class="navbox" aria-label="Workout days">
 <div class="daynav">
-<a href="#sunday">Sun · Push</a><a href="#monday">Mon · Legs</a><a href="#tuesday">Tue · Core</a><a href="#wednesday">Wed · Mobility</a><a href="#thursday">Thu · Pull</a><a href="#friday">Fri · Legs + abs</a><a href="#saturday">Sat · Rest</a>
+<a href="#sunday">Sun · Upper A</a><a href="#monday">Mon · Legs A</a><a href="#tuesday">Tue · Core</a><a href="#wednesday">Wed · Recovery</a><a href="#thursday">Thu · Upper B</a><a href="#friday">Fri · Legs B</a><a href="#saturday">Sat · Rest</a>
 </div>
 </nav>
 
-<section class="intro-card">
-<h2>How this plan is organised</h2>
-<p>The exercises are deliberately different from one day to another. You will train chest, shoulders, triceps, back, biceps, forearms, wrists, thighs, glutes, hamstrings, calves and core without repeating the same main movement every day.</p>
-<div class="callout"><strong>Equipment used:</strong> dumbbells, a securely installed pull-up bar, your hand gripper and your foot-stretching device. The stretching device is for gentle flexibility work only; do not force your feet or knees into a painful range.</div>
-<p><strong>Start sensibly:</strong> warm up for 3–5 minutes. For the first two weeks, use 2 sets per exercise and the lower end of each rep range. Rest 60–90 seconds between sets. Leave 2–3 good reps in reserve instead of training to failure.</p>
+<section class="panel">
+<h2>How to follow this plan</h2>
+<p>Do the exercises in the order shown. Start with the lower end of each rep range and keep about 2 good repetitions in reserve. Rest 60–90 seconds between normal sets and up to 2 minutes after harder sets. Warm up for 4–5 minutes before strength days.</p>
+<div class="callout"><strong>First two weeks:</strong> do 2 sets per exercise while you learn the movements. From week 3, use the listed sets if you are recovering well. Good technique and steady progression matter more than doing extra exercises for the sake of it.</div>
+<p>On pull-ups, use only a firmly installed bar. If you cannot yet do a full rep, practise a controlled partial range rather than jumping, swinging or using an unstable chair.</p>
 </section>
 
 <div id="workout-days"></div>
 
 <section class="coverage">
-<h2>Neck, posture &amp; jawline</h2>
-<p>Do this gentle 3–4 minute posture routine on most days. Chin tucks and neck stretches can help posture and comfort, but they do not burn neck or face fat. Do not use neck weights, neck bridges or aggressive jaw trainers.</p>
-<div class="two-col">
-<div class="mini"><h3>Chin tucks</h3><p>2 × 8 gentle reps. Sit tall and glide your head straight back, as if making a small double chin. Hold 2–3 seconds. Do not look down.</p></div>
-<div class="mini"><h3>Neck side stretch</h3><p>15–20 seconds each side. Tilt your ear gently towards your shoulder without pulling your head with your hand.</p></div>
-<div class="mini"><h3>Shoulder-blade squeezes</h3><p>2 × 10 reps. Draw your shoulder blades gently back and down. Keep your shoulders away from your ears.</p></div>
-<div class="mini"><h3>Jaw relaxation</h3><p>Take 5 slow breaths with your teeth slightly apart and your jaw relaxed. Do not clench or force your jaw forward.</p></div>
+<h2>How to use your equipment</h2>
+<div class="tool-panel">
+<h3>1. Spring-style tummy trimmer</h3>
+<p>This assumes your model has two foot pedals or loops, a spring and a handle. Use it while seated on a non-slip mat. It is a resistance tool for controlled arm and upper-body pulls; it does not selectively burn tummy fat.</p>
+<div class="tool-dose">Use: 2 days per week · 2 sets × 8–12 slow reps</div>
+<p><b>Sunday — seated arm curl:</b></p>
+<ol class="tool-steps">
+<li>Sit on the floor with your legs extended comfortably. Secure both feet in the pedals/loops and hold the handle with palms facing up.</li>
+<li>Keep your upper arms close to your sides. Bend your elbows to bring the handle towards your lower chest, without leaning backwards.</li>
+<li>Pause briefly, then let the spring return slowly. Do not let it snap back.</li>
+</ol>
+<p><b>Thursday — seated row:</b></p>
+<ol class="tool-steps">
+<li>Use the same secure seated setup, this time beginning with your arms extended in front of you.</li>
+<li>Keep your back tall and your stomach gently braced. Pull the handle towards your lower ribs by drawing your elbows back.</li>
+<li>Return slowly. Do not twist your torso, jerk the handle or stretch the spring to its limit.</li>
+</ol>
+<p><b>Before every use:</b> inspect the spring, straps, pedals and handle for cracks, rust, fraying or looseness. Keep your feet secure, use a comfortable range, and stop if you feel pain. If your particular model's manual shows a different setup, follow that manual instead.</p>
 </div>
-<div class="callout"><strong>Important:</strong> a defined jawline depends on overall body composition, genetics and facial structure. You cannot selectively burn fat from the chin or neck. If you have an actual new lump or swelling at the front of your neck, or trouble swallowing or breathing, get medical advice rather than treating it as fat or trying neck exercises.</div>
+
+<div class="tool-panel">
+<h3>2. Hand gripper</h3>
+<div class="tool-dose">Tuesday and Thursday · 2 sets × 10–15 reps per hand</div>
+<ol class="tool-steps">
+<li>Set the resistance so you can close the gripper smoothly without twisting your wrist.</li>
+<li>Keep your wrist straight and your elbow relaxed. Squeeze for about 1 second.</li>
+<li>Open your hand slowly over 2–3 seconds. Finish the set before your grip completely fails.</li>
+</ol>
+<p>Do not test maximum squeezes every day. Stop if you feel finger, wrist or elbow pain, tingling or numbness.</p>
+</div>
+
+<div class="tool-panel">
+<h3>3. Foot-stretching device</h3>
+<div class="tool-dose">Wednesday · 2 gentle rounds × 15–20 seconds</div>
+<p>Use it only for a mild ankle/calf or foot stretch while seated. Keep the knee relaxed, move gradually and stop at gentle tension. Do not force the feet, pull hard on the knees or use bouncing movements. Follow the device's own instructions if it has a prescribed position.</p>
+</div>
 </section>
 
 <section class="coverage">
-<h2>Stomach fat, abs &amp; overall leanness</h2>
-<p>Core exercises strengthen your abdominal muscles, but they cannot selectively remove lower-belly fat. For a leaner waist, combine consistent strength training with a modest, sustainable calorie deficit, protein-rich meals, vegetables, fruit and regular activity. Avoid crash diets and dehydration.</p>
-<p>For general health, gradually build towards about 150 minutes of moderate aerobic activity per week. You can use outdoor walking, dancing, stair climbing or a low-impact home circuit such as the Tuesday options—no cardio machine is needed. Start with what feels manageable.</p>
+<h2>Neck and posture routine</h2>
+<p>Do this gently 3–4 days per week, preferably after a workout or during a break. These movements support posture and mobility; they do not remove neck fat or treat thyroid enlargement.</p>
+<div class="two-col">
+<div class="mini"><h3>Chin tucks</h3><p>2 × 8 reps. Look straight ahead and glide your head gently backwards, as if making a small double chin. Hold 2 seconds. Do not tilt your head down.</p></div>
+<div class="mini"><h3>Shoulder-blade squeezes</h3><p>2 × 10 reps. Draw the shoulder blades gently back and down. Keep your neck relaxed and shoulders away from your ears.</p></div>
+<div class="mini"><h3>Neck side stretch</h3><p>Hold 15–20 seconds each side. Bring one ear gently towards the same-side shoulder without pulling your head with your hand.</p></div>
+<div class="mini"><h3>Jaw relaxation</h3><p>Take 5 slow breaths with your teeth slightly apart and your jaw relaxed. Do not clench or use aggressive jaw trainers.</p></div>
+</div>
+<div class="callout"><strong>Note:</strong> a sharper jawline is influenced by overall body composition, genetics and facial structure. You cannot spot-reduce fat from the face or neck. New swelling or a lump at the front of the neck should be assessed medically rather than trained away.</div>
 </section>
 
 <section class="coverage">
-<h2>Strong hands, wrists &amp; forearms</h2>
-<ul class="small-list">
-<li>Use the hand gripper for 2 sets of 10–15 controlled squeezes per hand, twice a week. Choose resistance that lets you keep the motion smooth.</li>
-<li>The Thursday wrist curls train the forearm flexors and extensors. Use light dumbbells and small, controlled movements.</li>
-<li>Do not squeeze the gripper hard every day. Stop if you develop wrist, finger or elbow pain, tingling or numbness.</li>
-</ul>
+<h2>Your 12-week progress plan</h2>
+<div class="week-grid">
+<div class="mini"><b>Weeks 1–2 · Learn</b><p>Use 2 sets, lower reps and controlled technique. Finish each set feeling you could still do 2–3 good reps.</p></div>
+<div class="mini"><b>Weeks 3–6 · Build</b><p>Move to the listed sets. Add 1 rep at a time when your form stays good and recovery is comfortable.</p></div>
+<div class="mini"><b>Weeks 7–10 · Progress</b><p>When you reach the top of the rep range, use a slightly heavier dumbbell if available, or lower the weight for 3 seconds and pause briefly.</p></div>
+<div class="mini"><b>Weeks 11–12 · Review</b><p>Keep training consistently. Compare your exercise reps, pull-up control, waist measurement and photos taken in the same lighting.</p></div>
+<div class="mini"><b>Every week · Recover</b><p>Keep Wednesday light and Saturday restful. If you are unusually sore or tired, reduce sets for a few days.</p></div>
+<div class="mini"><b>Three-month goal</b><p>Noticeable improvements in strength and stamina are realistic; visible physique changes are possible, but the amount varies. No routine can guarantee a particular look in 12 weeks.</p></div>
+</div>
+<p>Core exercises strengthen your stomach muscles; they do not selectively burn stomach fat. A leaner waist depends on overall fat loss as well as training. Keep the focus on consistency and progressive strength work rather than daily punishment.</p>
 </section>
 
-<section class="coverage">
-<h2>How to progress</h2>
-<ul class="small-list">
-<li>When you can complete the top of the rep range with good form in every set for two workouts, add a small amount of weight or 1–2 reps.</li>
-<li>If your dumbbells are fixed at 5 kg, progress with slower lowering, pauses and controlled single-arm or single-leg variations rather than swinging.</li>
-<li>Do not do pull-ups from a bar that shifts or feels loose. Check its anchors and wall before using it.</li>
-<li>Take the Saturday rest day seriously. If soreness affects your movement, make the next workout lighter.</li>
-</ul>
-</section>
-
-<p class="footer">Exercise demonstrations are linked to their FitFocus exercise guides. GIFs load automatically as each card approaches the screen; no click or expansion is needed. If a GIF host request fails, the card shows its guide link instead. This plan is general fitness education, not a medical diagnosis or a personalised training prescription.</p>
+<p class="footer">Exercise GIFs and form guides are credited to FitFocus. Images load automatically as each card approaches the screen. If a GIF host request fails, its card displays a direct link to the form guide instead. This is general exercise education, not medical advice.</p>
 </div>
 
 <script>
 const CDN = "https://d3d2ynhodh9o1z.cloudfront.net/exercises/";
 const days = [
 {
- id:"sunday", label:"Strength · Push", title:"Sunday: Chest, shoulders & triceps",
- intro:"Train your chest, front and side shoulders, and triceps. Keep every repetition controlled.",
- note:"Warm up: 3–5 minutes of easy arm circles, shoulder rolls and gentle wall push-ups.",
+ id:"sunday",label:"Upper body A · Push",title:"Sunday: Chest, shoulders & triceps",
+ intro:"Build your pushing strength and shoulder shape. Use a smooth tempo and keep your neck relaxed.",
+ note:"Warm up: arm circles, shoulder rolls and 6–8 easy wall or knee push-ups.",
  exercises:[
-  {name:"Push-ups",muscle:"Chest · triceps",dose:"3 sets × 6–12 reps",desc:"Keep your body in one straight line. Use an incline against a sturdy table or wall if full push-ups are too difficult.",file:"push-up.gif",guide:"https://www.fitfocusai.com/exercise/push-up"},
-  {name:"Dumbbell shoulder press",muscle:"Shoulders · triceps",dose:"3 sets × 8–12 reps",desc:"Brace your stomach, avoid arching your lower back and press smoothly overhead. Use a lighter load if you have to lean back.",file:"dumbbell-seated-shoulder-press.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-shoulder-press"},
-  {name:"Dumbbell lateral raise",muscle:"Side shoulders",dose:"2 sets × 10–15 reps",desc:"Use light dumbbells. Raise only to about shoulder height and avoid swinging your body.",file:"dumbbell-lateral-raise.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-lateral-raise"},
-  {name:"Dumbbell standing triceps extension",muscle:"Triceps",dose:"2 sets × 10–12 reps",desc:"Keep your elbows pointing mostly forward and move through a comfortable range. Do not force the elbow joint.",file:"dumbbell-standing-triceps-extension.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-standing-triceps-extension"}
+  {name:"Push-ups",muscle:"Chest · shoulders · triceps",dose:"3 sets × 6–12 reps",desc:"Keep your head, hips and heels in one line. Use knee push-ups if full reps make your hips sag.",file:"push-up.gif",guide:"https://www.fitfocusai.com/exercise/push-up"},
+  {name:"Dumbbell front raise",muscle:"Front shoulders",dose:"2 sets × 10–12 reps",desc:"Stand tall and raise the dumbbells in front only to shoulder height. Do not swing or lean backwards.",file:"dumbbell-front-raise.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-front-raise"},
+  {name:"Dumbbell lateral raise",muscle:"Side shoulders",dose:"2 sets × 10–15 reps",desc:"Use a light weight, keep a slight elbow bend and raise to shoulder height without shrugging.",file:"dumbbell-lateral-raise.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-lateral-raise"},
+  {name:"Standing dumbbell triceps extension",muscle:"Triceps",dose:"2 sets × 8–12 reps",desc:"Keep your upper arm steady as you bend and straighten the elbow. Use one dumbbell with both hands if that is easier to control.",file:"dumbbell-standing-triceps-extension.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-standing-triceps-extension"}
  ]
 },
 {
- id:"monday",label:"Strength · Legs A",title:"Monday: Thighs, glutes & calves",
- intro:"A leg-focused session for quads, glutes and calves using dumbbells and bodyweight.",
- note:"Warm up: 3–5 minutes of easy hip hinges, ankle circles and slow chair sit-to-stands.",
+ id:"monday",label:"Legs A · Main strength",title:"Monday: Quads, hamstrings, glutes & calves",
+ intro:"This is your main lower-body strength session. Move slowly enough to stay balanced and keep your back neutral.",
+ note:"Warm up: ankle circles, hip hinges and a few slow bodyweight squats.",
  exercises:[
-  {name:"Dumbbell goblet squat",muscle:"Quads · glutes",dose:"3 sets × 8–12 reps",desc:"Hold one dumbbell close to your chest. Sit between your hips, keep your feet planted and stand without rushing.",file:"dumbbell-goblet-squat.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-goblet-squat"},
-  {name:"Dumbbell lunge",muscle:"Thighs · glutes",dose:"2 sets × 6–10 reps per leg",desc:"Take a comfortable step and lower only as far as you can control. Start with bodyweight if balance is uncertain.",file:"dumbbell-lunge.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-lunge"},
-  {name:"One-leg floor calf raise",muscle:"Calves",dose:"2–3 sets × 10–15 reps per leg",desc:"Hold a wall lightly for balance. Rise slowly onto the ball of your foot, pause, then lower with control.",file:"one-leg-floor-calf-raise.gif",guide:"https://www.fitfocusai.com/exercise/one-leg-floor-calf-raise"}
+  {name:"Dumbbell goblet squat",muscle:"Quads · glutes",dose:"3 sets × 8–12 reps",desc:"Hold one dumbbell close to your chest. Sit between your hips, keep your feet planted and stand smoothly.",file:"dumbbell-goblet-squat.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-goblet-squat"},
+  {name:"Dumbbell forward lunge",muscle:"Quads · glutes",dose:"2 sets × 6–10 reps per leg",desc:"Step forward, lower only as far as you can control, then push back to standing. Start without dumbbells if balance is difficult.",file:"dumbbell-lunge.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-lunge"},
+  {name:"Dumbbell Romanian deadlift",muscle:"Hamstrings · glutes",dose:"3 sets × 8–12 reps",desc:"Keep a soft bend in your knees and push your hips backwards. Lower the dumbbells close to your legs; stop before your back rounds.",file:"dumbbell-romanian-deadlift.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-romanian-deadlift"},
+  {name:"Dumbbell standing calf raise",muscle:"Calves",dose:"3 sets × 12–15 reps",desc:"Hold the dumbbells by your sides. Rise onto your toes, pause, then lower slowly. Hold a wall lightly for balance if needed.",file:"dumbbell-standing-calf-raise.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-standing-calf-raise"}
  ]
 },
 {
- id:"tuesday",label:"Core · Conditioning",title:"Tuesday: Core & no-machine cardio",
- intro:"Strengthen your midsection and build stamina with movements that need only floor space.",
- note:"Complete the two core exercises first. Then do the cardio movements at a pace where you can still speak in short sentences.",
+ id:"tuesday",label:"Core · Conditioning",title:"Tuesday: Abs, sides, stamina & grip",
+ intro:"A shorter session for trunk control, side-core strength, conditioning and hand strength. Keep the cardio movement controlled rather than racing.",
+ note:"Rest 45–60 seconds between core sets. During mountain climbers, slow down or step one foot forward at a time if jumping feels uncomfortable.",
  exercises:[
-  {name:"Dead bug",muscle:"Deep core · abs",dose:"2–3 sets × 8 reps per side",desc:"Keep your lower back comfortably steady as you extend the opposite arm and leg. Shorten the range if your back arches.",file:"dead-bug.gif",guide:"https://www.fitfocusai.com/exercise/dead-bug"},
-  {name:"Side plank",muscle:"Obliques · core",dose:"2 sets × 15–25 seconds per side",desc:"Use the bent-knee version if needed. Keep your hips lifted without twisting your torso.",file:"bodyweight-incline-side-plank.gif",guide:"https://www.fitfocusai.com/exercise/side-plank"},
-  {name:"Astride jumps — step-out version",muscle:"Cardio · legs",dose:"3 rounds × 30 seconds",desc:"The GIF shows the jumping version. For a low-impact option, step one foot out at a time instead of jumping; land quietly and keep your knees soft.",file:"astride-jumps-male.gif",guide:"https://www.fitfocusai.com/exercise/astride-jumps-male"},
-  {name:"Ski steps — low-impact version",muscle:"Cardio · legs",dose:"3 rounds × 30 seconds",desc:"Move side to side with small steps. You do not need to jump. Rest 30–45 seconds between rounds.",file:"ski-step.gif",guide:"https://www.fitfocusai.com/exercise/ski-step"}
+  {name:"Dead bug",muscle:"Deep core · abs",dose:"2–3 sets × 8 reps per side",desc:"Keep your lower back gently pressed towards the floor. Move one leg at a time; shorten the range if your back arches.",file:"dead-bug.gif",guide:"https://www.fitfocusai.com/exercise/dead-bug"},
+  {name:"Side plank",muscle:"Obliques · core",dose:"2 sets × 15–25 seconds per side",desc:"Keep your elbow below your shoulder and lift your hips. Bend your knees for an easier version.",file:"bodyweight-incline-side-plank.gif",guide:"https://www.fitfocusai.com/exercise/side-plank"},
+  {name:"Mountain climber",muscle:"Core · conditioning",dose:"3 rounds × 20–30 seconds",desc:"Start in a high plank and bring your knees forward in turn. Keep your hips steady; use slow step-ins instead of running if needed.",file:"mountain-climber.gif",guide:"https://www.fitfocusai.com/exercise/mountain-climber"}
  ]
 },
 {
- id:"wednesday",label:"Mobility · Recovery",title:"Wednesday: Mobility & recovery",
- intro:"Keep this day gentle. Stretch comfortably and let your muscles recover from strength sessions.",
- note:"Do not bounce, force a stretch or use your foot-stretching device to push into pain.",
+ id:"wednesday",label:"Mobility · Recovery",title:"Wednesday: Neck, legs & gentle mobility",
+ intro:"This is intentionally lighter so your muscles and joints can recover before the next upper-body session.",
+ note:"No hard strength work today. Stretch only to mild tension, not pain.",
  exercises:[
-  {name:"Hamstring stretch",muscle:"Back of thighs",dose:"2 holds × 15–25 seconds per side",desc:"Keep the stretch mild and breathe normally. Your foot-stretching device may help only if it supports a comfortable, controlled stretch.",file:"hamstring-stretch.gif",guide:"https://www.fitfocusai.com/exercise/hamstring-stretch"},
-  {name:"Neck side stretch",muscle:"Neck mobility · posture",dose:"1–2 holds × 15–20 seconds per side",desc:"Keep the opposite shoulder relaxed. Do not pull your head with your hand or stretch into pain.",file:"neck-side-stretch.gif",guide:"https://www.fitfocusai.com/exercise/neck-side-stretch"}
+  {name:"Neck side stretch",muscle:"Neck mobility · posture",dose:"2 holds × 15–20 seconds per side",desc:"Stand tall, relax the shoulders and tilt one ear gently towards the same-side shoulder. Do not pull your head.",file:"neck-side-stretch.gif",guide:"https://www.fitfocusai.com/exercise/neck-side-stretch"},
+  {name:"Hamstring stretch",muscle:"Back of thighs",dose:"2 holds × 20–30 seconds per side",desc:"Hinge gently from the hips with a straight back. You may use your foot-stretching device for a mild stretch if its design supports this position.",file:"hamstring-stretch.gif",guide:"https://www.fitfocusai.com/exercise/hamstring-stretch"}
  ]
 },
 {
- id:"thursday",label:"Strength · Pull",title:"Thursday: Back, biceps, grip & wrists",
- intro:"Build your back and arms, then finish with light forearm and wrist work.",
- note:"Use an assisted pull-up or slow controlled negative if a full pull-up is not yet comfortable. Secure the bar before every session.",
+ id:"thursday",label:"Upper body B · Pull",title:"Thursday: Back, arms, chest & grip",
+ intro:"Train your back and arms from a different angle, then add a close-grip push-up variation for the triceps.",
+ note:"Keep the pull-up bar completely secure. Do not kip, swing or jump into repetitions.",
  exercises:[
-  {name:"Pull-ups or assisted pull-ups",muscle:"Back · biceps · grip",dose:"3 sets × 3–8 reps",desc:"Avoid swinging or kicking. Use foot assistance if needed and stop before your grip or shoulder control fails.",file:"pull-up.gif",guide:"https://www.fitfocusai.com/exercise/pull-up"},
-  {name:"One-arm dumbbell row",muscle:"Back · lats",dose:"3 sets × 8–12 reps per side",desc:"Support your free hand on a stable surface, keep your back neutral and pull your elbow towards your hip.",file:"dumbbell-one-arm-bent-over-row.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-one-arm-bent-over-row"},
-  {name:"Dumbbell reverse fly",muscle:"Rear shoulders · upper back",dose:"2 sets × 10–12 reps",desc:"Use very light dumbbells, hinge at the hips and avoid shrugging. Skip it if you cannot control the movement.",file:"dumbbell-reverse-fly.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-reverse-fly"},
-  {name:"Dumbbell biceps curl",muscle:"Biceps",dose:"2 sets × 8–12 reps",desc:"Keep your elbows close to your sides. Do not swing your torso to lift the weight.",file:"dumbbell-biceps-curl.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-biceps-curl"},
-  {name:"Dumbbell hammer curl",muscle:"Biceps · forearms",dose:"2 sets × 8–12 reps",desc:"Keep your palms facing each other and lower slowly. Choose a weight you can control.",file:"dumbbell-hammer-curl.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-hammer-curl"},
-  {name:"Seated palms-up wrist curl",muscle:"Wrist flexors · forearms",dose:"2 sets × 12–15 reps",desc:"Rest your forearms on your thighs and move only your wrists. Use a light dumbbell.",file:"dumbbell-seated-palms-up-wrist-curl.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-seated-palms-up-wrist-curl"},
-  {name:"Dumbbell reverse wrist curl",muscle:"Wrist extensors · forearms",dose:"2 sets × 10–12 reps",desc:"Use a very light load and a small range. Stop if you feel wrist or elbow pain.",file:"dumbbell-reverse-wrist-curl.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-reverse-wrist-curl"}
+  {name:"Pull-ups",muscle:"Lats · upper back · biceps",dose:"3 sets × 3–8 reps",desc:"Start by drawing your shoulders down away from your ears. Pull without swinging. If full reps are not ready, practise a controlled partial range.",file:"pull-up.gif",guide:"https://www.fitfocusai.com/exercise/pull-up"},
+  {name:"One-arm dumbbell bent-over row",muscle:"Upper back · lats",dose:"3 sets × 8–12 reps per side",desc:"Hinge at the hips with a flat back. Let the dumbbell hang, then pull your elbow towards your hip. No bench or support is needed.",file:"dumbbell-one-arm-bent-over-row.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-one-arm-bent-over-row"},
+  {name:"Dumbbell reverse fly",muscle:"Rear shoulders · upper back",dose:"2 sets × 10–12 reps",desc:"Hinge forward with a straight back. Use light dumbbells and raise your arms out to the sides without shrugging.",file:"dumbbell-reverse-fly.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-reverse-fly"},
+  {name:"Dumbbell biceps curl",muscle:"Biceps",dose:"2 sets × 8–12 reps",desc:"Stand tall, keep your elbows by your sides and lower the dumbbells slowly. Do not swing your body.",file:"dumbbell-biceps-curl.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-biceps-curl"},
+  {name:"Dumbbell hammer curl",muscle:"Biceps · forearms",dose:"2 sets × 8–12 reps",desc:"Keep palms facing each other and elbows close to your torso. Use a weight you can lower without swinging.",file:"dumbbell-hammer-curl.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-hammer-curl"},
+  {name:"Close-grip push-up",muscle:"Triceps · chest",dose:"2 sets × 6–10 reps",desc:"Place hands slightly narrower than a regular push-up, not forced into a diamond. Keep elbows close; use the knee version if needed.",file:"close-grip-push-up.gif",guide:"https://www.fitfocusai.com/exercise/close-grip-push-up"}
  ]
 },
 {
- id:"friday",label:"Strength · Legs B",title:"Friday: Hamstrings, glutes & abs",
- intro:"Train the back of your legs and glutes, then finish with a controlled abdominal exercise.",
- note:"Keep the dumbbells close to your legs during the hinge. If your back rounds, shorten the range or reduce the weight.",
+ id:"friday",label:"Legs B · Glutes & abs",title:"Friday: Glutes, thighs & hanging core",
+ intro:"Your second lower-body day uses a different lunge direction and floor-based glute work, then finishes with abs.",
+ note:"Keep the reps smooth. For hanging knee raises, stop if you start swinging or if the pull-up bar feels unstable.",
  exercises:[
-  {name:"Dumbbell Romanian deadlift",muscle:"Hamstrings · glutes",dose:"3 sets × 8–12 reps",desc:"Push your hips backwards with a soft bend in the knees. Keep the weights close and stop when you feel a hamstring stretch without rounding your back.",file:"dumbbell-romanian-deadlift.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-romanian-deadlift"},
-  {name:"Glute bridge march",muscle:"Glutes · hips · core",dose:"2 sets × 8–10 marches per side",desc:"Lift your hips without arching your lower back. If the marching version is too difficult, hold a regular glute bridge for 15–20 seconds.",file:"glute-bridge-march.gif",guide:"https://www.fitfocusai.com/exercise/glute-bridge-march"},
-  {name:"Floor crunch",muscle:"Abs",dose:"2 sets × 10–15 reps",desc:"Lift your shoulder blades a little by tightening your abs. Keep your neck relaxed and do not pull your head forward.",file:"crunch-floor.gif",guide:"https://www.fitfocusai.com/exercise/crunch"}
+  {name:"Dumbbell rear lunge",muscle:"Glutes · quads",dose:"2 sets × 8–10 reps per leg",desc:"Step backwards and lower under control. Push through the front foot to return. Begin with bodyweight if needed.",file:"dumbbell-rear-lunge.gif",guide:"https://www.fitfocusai.com/exercise/dumbbell-rear-lunge"},
+  {name:"Glute bridge march",muscle:"Glutes · hamstrings · core",dose:"3 sets × 8–10 marches per side",desc:"Lie on your back, lift your hips and keep your ribs down. Lift one foot at a time without letting your hips twist.",file:"glute-bridge-march.gif",guide:"https://www.fitfocusai.com/exercise/glute-bridge-march"},
+  {name:"Hanging knee raise",muscle:"Lower abs · grip",dose:"2 sets × 5–10 reps",desc:"Hang still from your secure bar, brace your abs and lift your knees without swinging. Bend your knees and use a smaller range at first.",file:"assisted-hanging-knee-raise.gif",guide:"https://www.fitfocusai.com/exercise/assisted-hanging-knee-raise"},
+  {name:"Floor crunch",muscle:"Abs",dose:"2 sets × 10–15 reps",desc:"Keep your feet on the floor and hands lightly beside your head. Lift your shoulder blades a few inches; do not pull your neck forward.",file:"crunch-floor.gif",guide:"https://www.fitfocusai.com/exercise/crunch"}
  ]
 },
 {
  id:"saturday",label:"Rest",title:"Saturday: Rest & reset",
- intro:"No strength workout today. Recovery helps you return stronger next week.",
- note:"Optional: a few comfortable stretches or an easy outdoor activity if you feel like moving. This is not a required workout.",
+ intro:"No structured workout today. Recovery is part of progress.",
+ note:"Optional easy movement is fine, but do not add extra strength sets just to make the day feel busy.",
  exercises:[]
 }
 ];
@@ -246,29 +278,35 @@ days.forEach(function(day){
    img.height = 360;
    img.loading = "lazy";
    img.decoding = "async";
+   img.src = CDN + item.file;
    const status = document.createElement("p");
    status.className = "load-status";
-   status.textContent = "Demo will load automatically as you scroll here.";
+   status.textContent = "GIF will load automatically as you scroll here.";
    img.addEventListener("load",function(){
     status.className = "load-status loaded";
     status.textContent = "GIF loaded";
    });
    img.addEventListener("error",function(){
     status.className = "load-status failed";
-    status.textContent = "GIF could not load from its host. Open the exercise guide below.";
-    img.alt = "GIF unavailable: " + item.name;
+    status.textContent = "GIF did not load from its host.";
     const fallback = document.createElement("div");
     fallback.className = "no-demo";
-    fallback.textContent = "The animation did not load. ";
+    fallback.textContent = "Animation unavailable. ";
     const link = document.createElement("a");
     link.href = item.guide;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
-    link.textContent = "Open the FitFocus exercise guide";
+    link.textContent = "Open the exercise guide";
     fallback.append(link);
     img.replaceWith(fallback);
    },{once:true});
-   demo.append(img,status);
+   const guideCaption = document.createElement("a");
+   guideCaption.className = "guide-link";
+   guideCaption.href = item.guide;
+   guideCaption.target = "_blank";
+   guideCaption.rel = "noopener noreferrer";
+   guideCaption.textContent = "Open form guide ↗";
+   demo.append(img,status,guideCaption);
    const copy = document.createElement("div");
    const h3 = document.createElement("h3");
    h3.textContent = item.name;
@@ -280,26 +318,39 @@ days.forEach(function(day){
    dose.textContent = item.dose;
    const desc = document.createElement("p");
    desc.textContent = item.desc;
-   const guide = document.createElement("a");
-   guide.className = "guide-link";
-   guide.href = item.guide;
-   guide.target = "_blank";
-   guide.rel = "noopener noreferrer";
-   guide.textContent = "Exercise guide ↗";
-   copy.append(h3,muscle,dose,desc,guide);
+   copy.append(h3,muscle,dose,desc);
    card.append(demo,copy);
    list.append(card);
-   img.src = CDN + item.file;
   });
   section.append(list);
  }else{
   const rest = document.createElement("div");
   rest.className = "callout";
-  rest.textContent = "Take the day off from structured strength training. Eat normally, hydrate and sleep well.";
+  rest.textContent = "Take the day off from structured strength training. Sleep, hydrate and let your muscles recover.";
   section.append(rest);
  }
  dayContainer.append(section);
 });
+
+function addToolDose(dayId, titleText, doseText, instructions){
+ const day = document.getElementById(dayId);
+ if(!day) return;
+ const box = document.createElement("div");
+ box.className = "tool-panel";
+ const title = document.createElement("h3");
+ title.textContent = titleText;
+ const dose = document.createElement("div");
+ dose.className = "tool-dose";
+ dose.textContent = doseText;
+ const p = document.createElement("p");
+ p.textContent = instructions;
+ box.append(title,dose,p);
+ day.append(box);
+}
+addToolDose("sunday","Tummy trimmer — seated arm curl","2 sets × 8–12 controlled reps","Sit on a mat with both feet secure in the pedals. Hold the handles palms-up, keep elbows close to your sides, curl the handle towards your lower chest, then return slowly. No leaning or spring snap-back.");
+addToolDose("thursday","Tummy trimmer — seated row","2 sets × 8–12 controlled reps","Sit with both feet secure in the pedals and arms extended comfortably. Keep your torso upright, brace gently and pull the handle towards your lower ribs by drawing your elbows back. Return slowly without twisting.");
+addToolDose("tuesday","Hand gripper","2 sets × 10–15 reps per hand","Keep your wrist straight. Squeeze smoothly for about 1 second and open over 2–3 seconds. Use resistance that lets you stop before your grip fails.");
+addToolDose("thursday","Hand gripper","2 sets × 10–15 reps per hand","Repeat the same controlled grip work. Do not squeeze to maximum or push through finger, wrist or elbow pain.");
 </script>
 </body>
 </html>
