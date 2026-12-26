@@ -278,7 +278,6 @@ days.forEach(function(day){
    img.height = 360;
    img.loading = "lazy";
    img.decoding = "async";
-   img.src = CDN + item.file;
    const status = document.createElement("p");
    status.className = "load-status";
    status.textContent = "GIF will load automatically as you scroll here.";
@@ -300,6 +299,7 @@ days.forEach(function(day){
     fallback.append(link);
     img.replaceWith(fallback);
    },{once:true});
+   img.src = CDN + item.file;
    const guideCaption = document.createElement("a");
    guideCaption.className = "guide-link";
    guideCaption.href = item.guide;
